@@ -15,7 +15,7 @@ Built as a **technical portfolio piece** showcasing production-ready frontend ar
 
 ## 🔗 Live Demo
 
-**Live Site:** [peddlewl.netlify.app](https://peddlewl.netlify.app){:target="_blank"}
+**Live Site:** [peddlewl.netlify.app](https://peddlewl.netlify.app)
 
 ### Demo Login
 > This is a demo environment with mock data.
@@ -307,7 +307,7 @@ Potential features for future development:
 Full-Stack Developer  
 
 📧 bikramveergill@gmail.com
-💼 [\[LinkedIn Profile\]  ](https://www.linkedin.com/in/bikramveer-gill/){:target="_blank"}
+💼 [\[LinkedIn Profile\]  ](https://www.linkedin.com/in/bikramveer-gill/)
 <!-- 🌐 [Portfolio Website] -->
 
 ---
@@ -327,4 +327,5 @@ This project is for demonstration and portfolio purposes.
 
 
 **Note:** This is a demonstration applicatinon built for educational and portfolio purposes. It is not affiliated with or endorsed by Nintendo, Game Freak, or The Pokémon Company.
+
 
