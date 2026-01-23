@@ -103,8 +103,8 @@ The primary technical focus areas are:
 ## 🚀 How to Use the App
 
 ### 1. Log In
-Use the demo credentials above.  
-A welcome modal appears on first visit explaining the demo environment.
+- Use the demo credentials above.  
+- A welcome modal appears on first visit explaining the demo environment.
 
 ### 2. Build Your Pokémon Party
 - Navigate to **Find a Pokémon**
@@ -327,5 +327,6 @@ This project is for demonstration and portfolio purposes.
 
 
 **Note:** This is a demonstration applicatinon built for educational and portfolio purposes. It is not affiliated with or endorsed by Nintendo, Game Freak, or The Pokémon Company.
+
 
 
