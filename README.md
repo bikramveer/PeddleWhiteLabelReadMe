@@ -15,7 +15,7 @@ Built as a **technical portfolio piece** showcasing production-ready frontend ar
 
 ## 🔗 Live Demo
 
-**Live Site:** https://peddlew1.netlify.app
+**Live Site:** https://peddlewl.netlify.app
 
 ### Demo Login
 > This is a demo environment with mock data.
@@ -324,5 +324,6 @@ This project is for demonstration and portfolio purposes.
 - Built as a technical showcase project
 
 ---
+
 
 **Note:** This is a demonstration applicatinon built for educational and portfolio purposes. It is not affiliated with or endorsed by Nintendo, Game Freak, or The Pokémo Company.
