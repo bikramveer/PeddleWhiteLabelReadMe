@@ -27,7 +27,7 @@ Built as a **technical portfolio piece** showcasing production-ready frontend ar
 
 ---
 
-## 🎯 Project Context
+## Project Context
 
 ### White-Label Architecture
 This application is a **themed implementation** of a flexible booking platform architecture. While it uses Pokémon as the content layer, the core booking system is designed to be white-labeled for various industries:
@@ -67,9 +67,9 @@ The primary technical focus areas are:
 
 ---
 
-## ✨ Core Features
+## Core Features
 
-### 🎮 Pokémon Party Management
+### Pokémon Party Management
 - Filter Pokémon by **type, generation, or name**
 - View detailed Pokémon stats (HP, Attack, Defense, etc.)
 - Add up to 6 Pokémon to your party
@@ -77,13 +77,13 @@ The primary technical focus areas are:
 - Party reset with confirmation and undo functionality
 - Persistent party storage across sessions
 
-### 🏛️ Gym Exploration
+### Gym Exploration
 - Browse gyms with an **accordion-style layout**
 - View gym leaders, types, and Pokémon rosters
 - Fully responsive gym cards optimized for mobile
 - Direct routing to gym-specific booking pages
 
-### 📅 Gym Battle Booking
+### Gym Battle Booking
 - Book gym battles using **date + time slot selection** (30-minute slots)
 - Enforced booking rules:
   - ❌ No overlapping battles
@@ -92,7 +92,7 @@ The primary technical focus areas are:
 - Confirmation modals with success and error states
 - View upcoming and past battles in an interactive calendar
 
-### 📱 Responsive & Mobile-First Design
+### Responsive & Mobile-First Design
 - Sidebar → hamburger menu transition on mobile
 - Slide-out navigation with smooth animations
 - Full-screen stat modals optimized for small screens
@@ -100,7 +100,7 @@ The primary technical focus areas are:
 
 ---
 
-## 🚀 How to Use the App
+## How to Use the App
 
 ### 1. Log In
 - Use the demo credentials above.  
@@ -127,7 +127,7 @@ The primary technical focus areas are:
 
 ---
 
-## 🛠️ Technical Highlights
+## Technical Highlights
 
 ### White-Label System Design
 - **Separation of content and logic** - Business logic independent of Pokémon theming
@@ -184,7 +184,7 @@ The primary technical focus areas are:
 
 ---
 
-## 🧰 Tech Stack
+## Tech Stack
 
 ### Frontend
 - **React** - UI framework
@@ -210,7 +210,7 @@ The primary technical focus areas are:
 
 ---
 
-## 📐 Architecture Overview
+## Architecture Overview
 
 ```text
 React App
@@ -240,7 +240,7 @@ React App
 
 ---
 
-## ⚠️ Demo Notes & Limitations
+## Demo Notes & Limitations
 
 **This is a white-label demonstration focusing on the customer-facing experience:**
 
@@ -288,7 +288,7 @@ Potential features for future development:
 
 ---
 <!-- 
-## 📸 Screenshots
+## Screenshots
 
 [Add screenshots of key features here]
 
@@ -301,7 +301,7 @@ Potential features for future development:
 
 --- -->
 
-## 👨‍💻 Author
+## Author
 
 **Bikramveer Gill**  
 Full-Stack Developer  
@@ -312,13 +312,13 @@ Full-Stack Developer
 
 ---
 
-## 📄 License
+## License
 
 This project is for demonstration and portfolio purposes.
 
 ---
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - Inspired by the Pokémon game series
 - Built as a technical showcase project
@@ -327,6 +327,7 @@ This project is for demonstration and portfolio purposes.
 
 
 **Note:** This is a demonstration applicatinon built for educational and portfolio purposes. It is not affiliated with or endorsed by Nintendo, Game Freak, or The Pokémon Company.
+
 
 
 
