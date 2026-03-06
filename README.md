@@ -306,8 +306,8 @@ Potential features for future development:
 **Bikramveer Gill**  
 Full-Stack Developer  
 
-📧 bikramveergill@gmail.com
-💼 [\[LinkedIn Profile\]  ](https://www.linkedin.com/in/bikramveer-gill/)
+bikramveergill@gmail.com
+[LinkedIn Profile](https://www.linkedin.com/in/bikramveer-gill/)
 <!-- 🌐 [Portfolio Website] -->
 
 ---
@@ -327,6 +327,7 @@ This project is for demonstration and portfolio purposes.
 
 
 **Note:** This is a demonstration applicatinon built for educational and portfolio purposes. It is not affiliated with or endorsed by Nintendo, Game Freak, or The Pokémon Company.
+
 
 
 
